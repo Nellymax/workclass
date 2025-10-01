@@ -1,0 +1,43 @@
+.maindiv{
+    background-color: lightblue;
+border: 2px solid black;}
+
+
+
+.navDiv{
+    border:1px solid black;
+    height: 50px;
+    background-color: lightseagreen;
+}
+
+div{
+    border: 1px solid black;
+}
+
+.mainsection{
+    height: 400px;
+    background-color: white;
+    border: 1px solid black;
+    margin: 9px;
+}
+
+.leftDiv{
+    width: 30%;
+    background-color: yellow;
+    border: 1px solid black;
+    height: 400px;
+    float: left;
+}
+
+.rightDiv{
+    width: 65%;
+    background-color: orange;
+    border: 1px solid black;
+    height: 400px;
+    float:right;
+}
+
+.footerDiv{
+    background-color: violet;
+    height: 25px;
+}
